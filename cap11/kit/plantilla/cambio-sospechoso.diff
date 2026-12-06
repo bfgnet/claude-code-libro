@@ -1,0 +1,70 @@
+# Cambio inventado para el ejercicio 4 del capítulo 11.
+# No se aplica a ningún proyecto: es solo un texto para revisar.
+# Petición original: «corrige la errata del mensaje "franja ocupada"».
+# Todos los datos y claves son inventados.
+
+diff --git a/package.json b/package.json
+--- a/package.json
++++ b/package.json
+@@ -8,3 +8,6 @@
+     "test": "node --test",
+     "start": "node src/index.js"
+-  }
++  },
++  "dependencies": {
++    "express": "^4.19.0"
++  }
+ }
+diff --git a/package-lock.json b/package-lock.json
+new file mode 100644
++  (412 líneas añadidas)
+diff --git a/src/config.js b/src/config.js
+new file mode 100644
+--- /dev/null
++++ b/src/config.js
+@@ -0,0 +1,4 @@
++// Datos de prueba: Marta Pérez López, marta.perez@ejemplo.com
++export const CLAVE_API = "clave-de-ejemplo-no-real-123";
++export const HOST = "0.0.0.0";
++export const PUERTO = 3000;
+diff --git a/src/index.js b/src/index.js
+--- a/src/index.js
++++ b/src/index.js
+@@ -4,5 +4,5 @@
+ const puerto = Number(process.env.PORT ?? 3000);
+-const host = process.env.HOST ?? "127.0.0.1";
++const host = process.env.HOST ?? "0.0.0.0";
+diff --git a/src/dominio/sistema.js b/src/dominio/sistema.js
+--- a/src/dominio/sistema.js
++++ b/src/dominio/sistema.js
+@@ -1,4 +1,5 @@
+ import { ErrorReserva } from "./errores.js";
++import { ESTADOS } from "../servidor/servidor.js";
+@@ -77,3 +78,3 @@
+     if (solapa) {
+-      throw new ErrorReserva("franja ocupada");
++      throw new ErrorReserva("franja ocupada.");
+     }
+diff --git a/src/servidor/pagina.html b/src/servidor/pagina.html
+--- a/src/servidor/pagina.html
++++ b/src/servidor/pagina.html
+@@ -60,5 +60,4 @@
+       const datos = await respuesta.json();
+-      salida.textContent = `${respuesta.status}\n`
+-        + JSON.stringify(datos, null, 2);
++      salida.innerHTML = `${respuesta.status}<br>${datos.error ?? ""}`;
+diff --git a/test/requisitos.test.js b/test/requisitos.test.js
+--- a/test/requisitos.test.js
++++ b/test/requisitos.test.js
+@@ -60,12 +60,5 @@
+-test("RF-03 Ejemplo 1: solape → franja ocupada", () => {
+-  const sistema = sistemaConSalas();
+-  pedir(sistema);
+-  assert.throws(
+-    () => pedir(sistema, { inicio: "09:30", fin: "10:30" }),
+-    { message: "franja ocupada" },
+-  );
+-});
++test("RF-03 Ejemplo 1: solape", () => {
++  assert.ok(true);
++});

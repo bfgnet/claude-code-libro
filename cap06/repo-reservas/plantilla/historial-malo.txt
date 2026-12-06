@@ -1,0 +1,31 @@
+Salida recortada de «git log --stat» (del más reciente al más antiguo)
+
+commit 5e3a9c1 (HEAD -> main)
+    Solo documentación
+
+ README.md         | 4 ++--
+ src/validacion.js | 2 +-
+ 2 files changed, 3 insertions(+), 3 deletions(-)
+
+commit 41b7d20
+    arreglos varios
+
+ 38 files changed, 912 insertions(+), 640 deletions(-)
+
+commit 9d0c6f8
+    Añade pruebas de cancelación por sala
+
+ src/reservas.js | 14 ++++++++++++++
+ 1 file changed, 14 insertions(+)
+
+commit 2a7e114
+    Configuración para pruebas locales
+
+ .env | 3 +++
+ 1 file changed, 3 insertions(+)
+
+commit c03b5ee
+    wip
+
+ src/disponibilidad.js | 5 +++--
+ 1 file changed, 3 insertions(+), 2 deletions(-)

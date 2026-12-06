@@ -1,0 +1,38 @@
+[
+  {
+    "id": "a1b2c3d",
+    "mensaje": "Implementa la aplicación",
+    "archivos": [
+      { "ruta": "package.json", "anadidas": 12, "borradas": 2 },
+      { "ruta": "package-lock.json", "anadidas": 410, "borradas": 0 },
+      { "ruta": "src/index.js", "anadidas": 30, "borradas": 1 },
+      { "ruta": "src/db.js", "anadidas": 88, "borradas": 0 },
+      { "ruta": "src/auth.js", "anadidas": 74, "borradas": 0 },
+      { "ruta": "src/usuarios.js", "anadidas": 61, "borradas": 0 },
+      { "ruta": "src/reservas.js", "anadidas": 120, "borradas": 0 },
+      { "ruta": "src/recursos.js", "anadidas": 55, "borradas": 0 },
+      { "ruta": "src/rutas.js", "anadidas": 97, "borradas": 0 },
+      { "ruta": "src/middleware.js", "anadidas": 40, "borradas": 0 },
+      { "ruta": "src/config.js", "anadidas": 18, "borradas": 0 },
+      { "ruta": "public/index.html", "anadidas": 140, "borradas": 0 },
+      { "ruta": "public/app.js", "anadidas": 210, "borradas": 0 },
+      { "ruta": "public/estilos.css", "anadidas": 95, "borradas": 0 },
+      { "ruta": "test/requisitos.test.js", "anadidas": 4, "borradas": 28 },
+      { "ruta": "docs/requisitos.md", "anadidas": 0, "borradas": 0 },
+      { "ruta": "CLAUDE.md", "anadidas": 0, "borradas": 0 },
+      { "ruta": ".env.example", "anadidas": 6, "borradas": 0 },
+      { "ruta": "Dockerfile", "anadidas": 14, "borradas": 0 },
+      { "ruta": "docker-compose.yml", "anadidas": 22, "borradas": 0 },
+      { "ruta": "docs/api.md", "anadidas": 77, "borradas": 0 },
+      { "ruta": "README.md", "anadidas": 35, "borradas": 4 },
+      { "ruta": "scripts/seed.js", "anadidas": 52, "borradas": 0 }
+    ]
+  },
+  {
+    "id": "e4f5a6b",
+    "mensaje": "arreglos",
+    "archivos": [
+      { "ruta": "src/reservas.js", "anadidas": 9, "borradas": 3 }
+    ]
+  }
+]

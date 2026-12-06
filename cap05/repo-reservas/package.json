@@ -1,0 +1,12 @@
+{
+  "name": "reservas-demo",
+  "version": "0.1.0",
+  "description": "Proyecto de practica del capitulo 5",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node --test",
+    "claudemd": "node scripts/comprobar-claudemd.js",
+    "peticion": "node scripts/comprobar-peticion.js"
+  }
+}

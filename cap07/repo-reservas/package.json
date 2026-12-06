@@ -1,0 +1,16 @@
+{
+  "name": "reservas-demo",
+  "version": "0.1.0",
+  "description": "Proyecto de practica del capitulo 7",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node --test",
+    "claudemd": "node scripts/comprobar-claudemd.js",
+    "peticion": "node scripts/comprobar-peticion.js",
+    "modelo": "node scripts/modelo-contexto.js",
+    "statusline:probar": "node scripts/statusline-contexto.js < plantilla/statusline-entrada.json",
+    "ctx": "node scripts/laboratorio-contexto.js",
+    "registro": "node scripts/comprobar-registro.js"
+  }
+}

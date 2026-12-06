@@ -1,0 +1,8 @@
+# Notas internas del autor: no se publican
+VERIFICACION-*.md
+
+# Sistema y dependencias
+node_modules/
+.DS_Store
+Thumbs.db
+.env

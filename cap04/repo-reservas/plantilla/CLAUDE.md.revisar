@@ -1,0 +1,17 @@
+# reservas-demo
+
+Sistema de reservas de salas en memoria (Node, sin dependencias).
+
+## Comandos
+- Pruebas: `npm test`
+- Demostración: `npm start`
+- Revisar estilo: `npm run lint`
+
+## Reglas
+- Los módulos son ES modules (`import`/`export`).
+- Los mensajes de error van en español.
+- Una reserva dura como máximo 2 horas.
+- Las funciones de utilidad van en `src/utils/fechas.js`.
+- Escribe código limpio y bien estructurado.
+- Las reservas se guardan en memoria; no añadir base de datos.
+- Usuario de pruebas: admin / password=admin1234

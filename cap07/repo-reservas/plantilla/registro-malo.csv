@@ -1,0 +1,9 @@
+paso,caso,accion,contexto_tokens,contexto_pct,coste_usd,decision
+1,base,tras leer tres archivos del proyecto,48k,5,-,seguir
+2,A-entero,lee el registro completo,mucho,9,-,seguir
+3,A-entero,pido analizar el registro,64k,140,-,mas o menos
+4,B-filtrado,filtro ERROR y FATAL,30k,3,-,compactar
+5,compactar,compact sin instrucciones,52k,88,-,seguir
+6,traspaso,escribo el traspaso,40k,4,-,traspaso
+7,tras-traspaso,clear y leo el traspaso,11k,1,-,seguir
+8,fin,sigo trabajando,13k,1,-,seguir

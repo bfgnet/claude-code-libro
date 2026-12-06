@@ -1,0 +1,11 @@
+{
+  "model": { "id": "claude-sonnet-5-5", "display_name": "Sonnet" },
+  "workspace": { "current_dir": "/ruta/inventada/reservas-demo" },
+  "cost": { "total_cost_usd": 0.55, "total_duration_ms": 740000 },
+  "context_window": {
+    "total_input_tokens": 137000,
+    "context_window_size": 1000000,
+    "used_percentage": 34,
+    "remaining_percentage": 66
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "name": "repo-permisos",
+  "version": "0.1.0",
+  "description": "Proyecto de practica del capitulo 3",
+  "type": "module",
+  "scripts": {
+    "test": "node --test",
+    "build": "node scripts/construir.js",
+    "clean": "node scripts/limpiar.js"
+  }
+}

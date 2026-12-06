@@ -1,0 +1,34 @@
+# CLAUDE.md
+
+## Introducción
+Este es un proyecto de software muy importante. Eres un asistente
+experto y debes ayudar siempre de la mejor manera posible.
+
+## Reglas generales
+- Escribe código limpio.
+- Sigue las buenas prácticas de la industria.
+- Intenta que todo funcione correctamente.
+- Comenta el código cuando proceda.
+- Haz commits con mensajes descriptivos.
+- Usa nombres de variables claros.
+- Maneja los errores de forma adecuada.
+- Escribe pruebas siempre que sea posible.
+
+## Estructura
+- src/ contiene el código
+- test/ contiene las pruebas
+- docs/ contiene la documentación
+
+## Comandos
+- Para lint: `npm run lint`
+- Para pruebas: `npm test`
+- Para compilar: `npm run build`
+
+## Estilo
+- Usa sangría de 2 espacios.
+- Usa sangría de 4 espacios.
+
+## Notas
+- Las reservas duran como máximo 2 horas.
+- La base de datos es PostgreSQL.
+- Contraseña de pruebas: admin1234
